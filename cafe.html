@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Cafe | Sign In</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      height: 60px;
+      background: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo {
+      width: 32px;
+      height: 32px;
+    }
+
+    .nav-title {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .nav-right {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Main Layout */
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #181818;
+      width: 100%;
+      max-width: 420px;
+      padding: 40px 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .logo {
+      width: 90px;
+      margin-bottom: 15px;
+    }
+
+    .brand {
+      color: #f59e0b;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #cfcfcf;
+      margin-bottom: 30px;
+    }
+
+    /* Google Button */
+    .google-btn {
+      width: 100%;
+      padding: 12px;
+      background: #ffffff;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background 0.2s ease;
+    }
+
+    .google-btn img {
+      width: 18px;
+    }
+
+    .google-btn:hover {
+      background: #f1f1f1;
+    }
+
+    .terms {
+      font-size: 12px;
+      color: #aaa;
+      margin-top: 20px;
+      line-height: 1.5;
+    }
+
+    .terms a {
+      color: #f59e0b;
+      text-decoration: none;
+    }
+
+    .terms a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="https://i.pinimg.com/736x/95/52/40/95524032f0d5bf3246ab64e07be56da2.jpg" alt="Campus Cafe Logo" class="nav-logo">
+      <span class="nav-title">Campus Cafe</span>
+    </div>
+    <div class="nav-right">⚙️</div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/95/52/40/95524032f0d5bf3246ab64e07be56da2.jpg" alt="Campus Cafe Logo" class="logo">
+
+      <h2 class="brand">Campus Cafe</h2>
+
+      <h1>Welcome to Campus<br> Cafe</h1>
+
+      <p class="subtitle">
+        Sign in to access delicious meals and place your orders
+      </p>
+
+      <button class="google-btn" onclick="signInWithGoogle()">
+        <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google">
+        Sign in with Google
+      </button>
+
+      <p class="terms">
+        By signing in, you agree to our
+        <a href="#">Terms of Service</a> and
+        <a href="#">Privacy Policy</a>.
+      </p>
+    </div>
+  </main>
+
+  <script>
+    function signInWithGoogle() {
+      alert(
+        "Google Sign-In clicked!\n\n" +
+        "This is a UI demo.\n" +
+        "Connect Firebase or Google OAuth here."
+      );
+    }
+  </script>
+
+</body>
+</html>
